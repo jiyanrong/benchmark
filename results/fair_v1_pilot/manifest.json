@@ -1,0 +1,163 @@
+{
+  "version": "fair_v1",
+  "mode": "pilot",
+  "accounting": "logical_v1",
+  "threshold": ">=ceil(phi*N)",
+  "qualification": "same configuration passes both metrics on all seeds",
+  "seeds": [
+    13,
+    37,
+    101
+  ],
+  "caps": [
+    8192
+  ],
+  "configs": [
+    [
+      "CMHeap",
+      156,
+      3,
+      342
+    ],
+    [
+      "CountHeap",
+      156,
+      3,
+      342
+    ],
+    [
+      "ElasticSketch",
+      68,
+      4108,
+      0
+    ],
+    [
+      "HeavyLocker",
+      169,
+      7,
+      0
+    ],
+    [
+      "SpaceSaving",
+      184,
+      0,
+      0
+    ],
+    [
+      "StableSketch",
+      3,
+      226,
+      0
+    ],
+    [
+      "WavingSketch",
+      120,
+      0,
+      0
+    ]
+  ],
+  "levels": [
+    50,
+    70,
+    95
+  ],
+  "phi": [
+    0.0001,
+    0.0002,
+    0.0005,
+    0.001
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "flags": [
+    "-O2",
+    "-std=c++17",
+    "-fno-strict-aliasing",
+    "-DFAIR_HH_V1",
+    "-static"
+  ],
+  "compiler": "g++ (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 13.2.0",
+  "binaries": {
+    "LOCK_STABLE": "b3bea6437f622d72c2d2a91b0e7410e6449a9d8b44272d9e361a07c0af07a458",
+    "WAVE": "ce9037505060e2cf9599543175314dfdd36bdd43fa55a93e42056b16fc65bffa",
+    "ELASTIC": "885f878b20fe30b2f60f55f7d6004d71e3da3c6c81780c7e54c12250e99a1812",
+    "SPACE": "dd049c0000c083b58b0e5c30f19f1384ed88b35bf3ce77982b9911e2b6aac2f4",
+    "HEAPS": "1e648d2b74752ddfa6061255092ec6e1a18f16a42998c3c46426821f7a5b1872"
+  },
+  "sources": {
+    "evaluation\\fair\\worker.cpp": "18bbc9f5b8bbf1920f64559d0200969d4f8e6810eab0972c4366b43ae2b1884d",
+    "evaluation\\fair\\benchmark.py": "4a17533070b0d330e5dec6ccd798449a9be8842f176fe5ca9b82be2923ec198d",
+    "evaluation\\fair\\build.py": "780fb65140b4621c1cf121c200bff748f936a3fdd1bf4241afbd3047cd01f913",
+    "evaluation\\heap_search_2stage.py": "3c6a1d56f4bdf4f4cba08d150ba4df2ecf83288cb068429513df13f2893a4076",
+    "algorithms\\HeavyLocker\\HeavyLocker-HeavyLockerSketch-74499f2\\BOBHASH64.h": "f5a60f5be5754167bbae89c4520193dacf6fd2d90ac238d2adecd1e7a69d222b",
+    "algorithms\\stable sketch\\Stable-Sketch-main\\heavy-item-detection\\hash.c": "881db15aa6e58b45fb3608eac62a1d4b5164ada56c1a83202f90b4e752489789",
+    "algorithms\\stable sketch\\Stable-Sketch-main\\heavy-item-detection\\hash.h": "54d8736a66cfca5014694a8b13c88a8bfe502854c2bcc604c208396e0cf18c29",
+    "algorithms\\SpaceSaving\\space-saving-master\\space-saving-master\\src\\space-saving.cpp": "2ee33cdbcabdfab34edf91bce55441013655b138182deb6c122f18d85628ab77",
+    "algorithms\\SpaceSaving\\space-saving-master\\space-saving-master\\src\\hash-map.cpp": "e910b5a36ab367c028b3eb1a0b524ad7a86836c1f935553819c44c8e087c759a",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\BOBHash32.cpp": "80cde1d377508957a72c696258144dc1b892e1ac42d9988de8e233b98a341052",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\heap_addon\\common\\BOBHash32.cpp": "80cde1d377508957a72c696258144dc1b892e1ac42d9988de8e233b98a341052",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\abstract.h": "6a38b9bfd748dafa10b31db4e94bb226e0ec86186906bceba2d54065c2586049",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\bitset.h": "1f8150bdf75ba76d9ce294336edd96d0720b58833426af7243120dde6fa348c3",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\CM.h": "e2b9669187bf71be9d5c6866ebc7f86c16231039baf9bb5af9d6ca7487665b70",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\common.h": "69dfa8cd099c386ae5d69a309a58ad17af8dc0cfa772e81a9e572a595420eb58",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\Count.h": "927a9024554846a20f1a8ef79e676e1cbe890ba2519deb444c770edfc85e7897",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\Count_Heap.h": "94d392a71391a299b600b0ce44ac40a4b8bfca5f3ddcc3b881aca843cf2d5628",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\data.h": "19f243928193e45797502129b7bbf105d7e82a7da96de534c2f2913b409ccfec",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\definition.h": "c7a981e7eb04312f2fe1a5d276fc21c2b69e6ec8b70b1fc30c73974d64cfd74b",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\fr.h": "4a3ae5b0b2ade0f449b403f7a3fbba766656bafd025f659b892e2da7a909e594",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\fr_cf.h": "658bdc522a8eae4a74aa98b32ea3f4999561e4f0d14c7056d299512b11360d4e",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\hash.h": "ff7c854b365a43c544687bd8d2fd72fb9739d6ccd6a1c5556187e2f805bcef7b",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\Heap.h": "0c120ffc3233cce43788917a5aae02037c957078bea486baa1980496ceaadc49",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\ld.h": "577da6a2aaabf57b056c6928407f6bc6b2a737f10856f5a96c4ec5487ceb6062",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\olf.h": "7214096ea0f806c9e6de681d55c5aff2eee82809da253731a6a50ea8c4324e26",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\on_off_sketch.h": "aa2534f35c7dedd8f79a6b97e63a9646b066ba7081fdc39df1b8bc3b77adc752",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\opensketch.h": "ad88b288fa265df37578a7b9707957777c99a1f457cc797fe3f988f563848c3f",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\pie.h": "0c2362df99a9ce001fb95ea53232b8a86e5f2d6a82a1a8c3c46943785c7330e6",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\small_space.h": "e7e5d47fc7395ca95bd1ea29963104d8b05bbc25d2fd31b6e7058b4187a9f08d",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\SpreadSketch.h": "783183d5c1b24fd33ab6a5362e246d9d0090c52ada450c83b3778bc670ed3e09",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\SS.h": "68fb155c841d321216c597bfc98c7871dbc4c37006ccf3fce0fde95d69f75aaa",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\StreamSummary.h": "9149db0e4014cd8459a2269cffc21d5d35f00660049ee19ee6e077dc3252b0d7",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\tlf.h": "1b7c0341ed0d3cd5aef33ced0a29b2efbe5d9e267e55eb271472f81991b750ce",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\USS.h": "f9546332af0b9daa48f662ad49aaf95c1b827558b0a6dce811a506b17ca7334c",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\utils.h": "10ac5f6f5d23cad84023f4f0592b582ae0bb9e74173ba087ee770df1cd228dbc",
+    "algorithms\\WavingSketch\\Waving-Sketch-master\\include\\Waving.h": "df4e3fb625ca95a81fefe177ddcfbd8a896fc0b32b2e87119fcfe66dc344cb1b",
+    "algorithms\\SpaceSaving\\space-saving-master\\space-saving-master\\src\\hash-map.h": "6c436c375608cee1d6143ae76328591077d98f1003b2227831202d6824d83a19",
+    "algorithms\\SpaceSaving\\space-saving-master\\space-saving-master\\src\\hasher.h": "224c05ecd7be4e38bd67cdd6fb7fc2a6592ed59fc4951da349ed7a135bd105c9",
+    "algorithms\\SpaceSaving\\space-saving-master\\space-saving-master\\src\\space-saving.h": "05625372416fb5ffe4ddf8e75adc60e505a0ce4e7a92384f997bb1c74a2e8d5d",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\ElasticSketch.h": "8aba28f6160e4382929698d5a1c115106b385d8425fcd6daa2ed4dbb72a49391",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\HeavyPart-noSIMD.h": "687613d93e6cff430f63c0dc4b191b8bc655032132ef439f4a93c5ee066217d6",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\HeavyPart.h": "e5bc282a457f71f43bece5dbc1acad5caee871fdda9a2bd37e97d9e390e3c5cb",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\LightPart.h": "d50d3c64c690d074ba53169eda85c80662d641244e4336c02a36583826bf1729",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\param.h": "24ecd2c08e3013c12c9867a6c36dbc16b0e68cec5983e004f7e27021836b8a96",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\RuntimeElasticSketch.h": "58aabcb029c1c5a15720e2f755eccc55a438bee4b0afca20d7e4295a66551543",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\RuntimeHeavyPart.h": "462601878e7db6d420fd652405d43960bc64364c816421156a5fae4a4359eb54",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\elastic\\RuntimeLightPart.h": "0bbf1da0331960d4e7e3e15d86a0867eb3781d92de2919241f742e939d55a919",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\BOBHash32.h": "e4a2a78b733461a9f785bdec3bcbcf3f20440ede3078c4fa8ae0694b3017f3b1",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\common.h": "111536dddc7947b29cafb51fd016973cf146fa94e9c94e7f9b8bedafb22191dc",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\counterInfo.h": "18f9effad42684dbab26feac2d548c47d72f435dbd9d97f23d7577493b60b26d",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\cuckoo_hashing.h": "0b9b4244f5cdea416a842f80ea943dcaf6760c0da0c0041b7fbf3d68e5946427",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\EMFSD.h": "812b3e60381e661b0d02ad8a9c0500b9d2712d68c99c63a7648b1bfd3479d54e",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\hash_functions.h": "34c081a917d5e5d88e0517475c5f3eca9a4d664f70ccfac33edebd4c1fc2feb3",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\hashInfo.h": "2f6eb2a8e10d82b57f84d63597a1fb923293a2d9e95041ffa65f386fe27b7700",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\k-ary.h": "d5250fdc240f37609e2336a52b5e8bba0ecaa4b3d4b01a5867723723b11be82a",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\os_galoisField.h": "25b46c783676297b8f02383040fecb4c12333bdab372e52bb5920120b2e2c17f",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\os_mangler.h": "abb80ee7015314e04bfe075919a6980305bfb9a2e04c5068584b9008430cb914",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\common\\packet.h": "56973532361879f9f9acf65fc2f15b0c3c005827bf94297daec937dac4038c5c",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\heap_addon\\common\\BOBHash32.h": "e4a2a78b733461a9f785bdec3bcbcf3f20440ede3078c4fa8ae0694b3017f3b1",
+    "algorithms\\Elasticsketch\\ElasticSketchCode\\src\\CPU\\heap_addon\\common\\cuckoo_hashing.h": "02568f7ba353183d40c4b207dcc7b132cc17ffe31319ffb26922c34812519112"
+  },
+  "heap_header_sha256": "7028aa6c751107afe618863d2844dc3489d62655cc332a884d35379baae2dc8d",
+  "inputs": [
+    {
+      "name": "zipf_0.3_2m.dat",
+      "sha256": "cc2bf5743637a4ebcd6a0d9e46daedc04f3d0292d6e5c6f605ea0007640cbf63",
+      "n": 2000000,
+      "keys_sha256": "d86a588b5b272725fee06214c75426d9c2bfabe0202dd720a13e91853ee213f2",
+      "observations": 84
+    }
+  ],
+  "tables": {
+    "zipf_0.3_2m_summary.csv": "e9d519169b067af9fa3fae2a9c5a744a50f2f68de4c9aa4592c9786065b98d8a",
+    "zipf_0.3_2m_trials.csv": "5cab97b04b1e489b17f7b5e0bd6e2dd35db1608ce5b4e730659a926b89d2673b"
+  }
+}

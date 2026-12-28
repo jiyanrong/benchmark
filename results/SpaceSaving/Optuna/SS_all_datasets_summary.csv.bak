@@ -1,0 +1,2 @@
+dataset,memory_budget_kb,phi,best_k,memory_kb,precision,recall,f1,aae,are,insert_mpps
+MAWI,16,0.001,180,15.211,0.4388888888888889,0.6370967741935484,0.5197368421052632,,,23.531

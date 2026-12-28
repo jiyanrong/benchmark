@@ -1,0 +1,15 @@
+{
+  "status": "ERROR",
+  "current_dataset": null,
+  "current_phi": null,
+  "current_k": 0,
+  "max_k": 765,
+  "completed_new_groups": 0,
+  "total_new_groups": 30,
+  "reused_groups": 2,
+  "fresh_configs": 471,
+  "configs_per_second": 3.3009,
+  "elapsed_seconds": 142.7,
+  "eta_upper_seconds": 6953,
+  "note": "[WinError 5] 拒绝访问。: 'C:\\\\Users\\\\Administrator\\\\Desktop\\\\HH_Comparison\\\\results\\\\NEW_ZIPF_3LEVEL\\\\SpaceSaving\\\\progress.json.tmp' -> 'C:\\\\Users\\\\Administrator\\\\Desktop\\\\HH_Comparison\\\\results\\\\NEW_ZIPF_3LEVEL\\\\SpaceSaving\\\\progress.json'"
+}

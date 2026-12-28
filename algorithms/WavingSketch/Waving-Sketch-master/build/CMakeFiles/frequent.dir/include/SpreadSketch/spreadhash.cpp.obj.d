@@ -1,0 +1,36 @@
+CMakeFiles/frequent.dir/include/SpreadSketch/spreadhash.cpp.obj: \
+ C:\Users\Administrator\Desktop\Waving-Sketch-master\include\SpreadSketch\spreadhash.cpp \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/stdio.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ C:\Users\Administrator\Desktop\Waving-Sketch-master\include\SpreadSketch\spreadhash.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/stdint.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/stdint.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/stddef.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/stddef.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/stdlib.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/cstdlib \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/limits.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/syslimits.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/limits.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/mm_malloc.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/errno.h \
+ D:/MinGW-w64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include/c++/bits/std_abs.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/string.h \
+ D:/MinGW-w64/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h

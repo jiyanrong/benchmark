@@ -1,0 +1,12 @@
+[DIAG] FirstPass START
+INSERT_MPPS=8.27275
+[DIAG] FirstPass END
+Parent current: 247
+Parent peak: 258
+Child count: 662
+HashMap slots: 892
+[DIAG] Query START
+[DIAG] Query END
+HH_QUERY_MS=0.000654
+
+EXIT_CODE=0

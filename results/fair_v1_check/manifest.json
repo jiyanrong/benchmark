@@ -1,0 +1,106 @@
+{
+  "version": "fair_v1",
+  "mode": "pilot",
+  "accounting": "logical_v1",
+  "threshold": ">=ceil(phi*N)",
+  "qualification": "same configuration passes both metrics on all seeds",
+  "seeds": [
+    13,
+    37,
+    101
+  ],
+  "caps": [
+    8192
+  ],
+  "configs": [
+    [
+      "CMHeap",
+      156,
+      3,
+      342
+    ],
+    [
+      "CountHeap",
+      156,
+      3,
+      342
+    ],
+    [
+      "ElasticSketch",
+      68,
+      4108,
+      0
+    ],
+    [
+      "HeavyLocker",
+      169,
+      7,
+      0
+    ],
+    [
+      "SpaceSaving",
+      184,
+      0,
+      0
+    ],
+    [
+      "StableSketch",
+      3,
+      226,
+      0
+    ],
+    [
+      "WavingSketch",
+      120,
+      0,
+      0
+    ]
+  ],
+  "levels": [
+    50,
+    70,
+    95
+  ],
+  "phi": [
+    0.0001,
+    0.0002,
+    0.0005,
+    0.001
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "flags": [
+    "-O2",
+    "-std=c++17",
+    "-fno-strict-aliasing",
+    "-DFAIR_HH_V1",
+    "-static"
+  ],
+  "compiler": "g++ (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 13.2.0",
+  "binaries": {
+    "LOCK_STABLE": "70c7bc23dcb46a661e3e8055e3ddb5d815465fb49a718cdbaf81791338cae322",
+    "WAVE": "9f1cde6ff2fb4e1b023bcb48228d78c4ab43226cb4f70fd236ee5d7a74d86b12",
+    "ELASTIC": "a033506594381f61d1b2d8dd6fb337ac111cfbbb9834a743e5518bf6984374a5",
+    "SPACE": "56314aa0740252d4e3ecdc5e395d0cf431493d6d2199a1cbc7b225304374bd56",
+    "HEAPS": "735b7b9129ea77c57208bc24b8a08e96c029240acb0aee42381dca99468a9084"
+  },
+  "sources": {
+    "build.py": "a59968dcb4d0d4f9d266ee59fcf6c73628f7c803a80d4e569385ad1ffae568c6",
+    "worker.cpp": "18bbc9f5b8bbf1920f64559d0200969d4f8e6810eab0972c4366b43ae2b1884d",
+    "benchmark.py": "de3514fae162ffe39aa9df5e83a295675c0b037c2167560fff3b243bbcc81ac5",
+    "heap_kernels.h": "7028aa6c751107afe618863d2844dc3489d62655cc332a884d35379baae2dc8d"
+  },
+  "inputs": [
+    {
+      "name": "zipf_0.3_2m.dat",
+      "sha256": "cc2bf5743637a4ebcd6a0d9e46daedc04f3d0292d6e5c6f605ea0007640cbf63",
+      "n": 2000000,
+      "keys_sha256": "d86a588b5b272725fee06214c75426d9c2bfabe0202dd720a13e91853ee213f2",
+      "observations": 84
+    }
+  ],
+  "tables": {
+    "zipf_0.3_2m_summary.csv": "e9d519169b067af9fa3fae2a9c5a744a50f2f68de4c9aa4592c9786065b98d8a",
+    "zipf_0.3_2m_trials.csv": "5cab97b04b1e489b17f7b5e0bd6e2dd35db1608ce5b4e730659a926b89d2673b"
+  }
+}

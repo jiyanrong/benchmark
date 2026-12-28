@@ -1,0 +1,1123 @@
+[2026-12-01 18:24:41] GRID HEAVYLOCKER START datasets=15 expected_trials=6975 seed=13
+[2026-12-01 18:24:45] GROUND TRUTH COMPUTED dataset=MAWI total=14187538
+[2026-12-01 18:24:45] START dataset=MAWI memory=16KB phi=0.001 completed=0/22
+[2026-12-01 18:24:46] STOPPED BY LIMIT new_trials=1
+[2026-12-02 07:18:42] GRID HEAVYLOCKER START datasets=15 expected_trials=6975 seed=13
+[2026-12-02 07:18:46] GROUND TRUTH COMPUTED dataset=MAWI total=14187538
+[2026-12-02 07:18:46] START dataset=MAWI memory=16KB phi=0.001 completed=1/22
+[2026-12-02 07:19:03] DONE dataset=MAWI memory=16KB phi=0.001
+[2026-12-02 07:19:03] START dataset=MAWI memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:19:23] DONE dataset=MAWI memory=16KB phi=0.003
+[2026-12-02 07:19:23] START dataset=MAWI memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:19:29] PROGRESS new_trials=50 dataset=MAWI memory=16KB phi=0.005 bucket=7
+[2026-12-02 07:19:43] DONE dataset=MAWI memory=16KB phi=0.005
+[2026-12-02 07:19:43] START dataset=MAWI memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:20:13] PROGRESS new_trials=100 dataset=MAWI memory=32KB phi=0.001 bucket=35
+[2026-12-02 07:20:21] DONE dataset=MAWI memory=32KB phi=0.001
+[2026-12-02 07:20:21] START dataset=MAWI memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:20:58] PROGRESS new_trials=150 dataset=MAWI memory=32KB phi=0.003 bucket=41
+[2026-12-02 07:21:01] DONE dataset=MAWI memory=32KB phi=0.003
+[2026-12-02 07:21:01] START dataset=MAWI memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:21:41] DONE dataset=MAWI memory=32KB phi=0.005
+[2026-12-02 07:21:41] START dataset=MAWI memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:21:43] PROGRESS new_trials=200 dataset=MAWI memory=64KB phi=0.001 bucket=3
+[2026-12-02 07:22:27] PROGRESS new_trials=250 dataset=MAWI memory=64KB phi=0.001 bucket=53
+[2026-12-02 07:22:59] DONE dataset=MAWI memory=64KB phi=0.001
+[2026-12-02 07:22:59] START dataset=MAWI memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:23:11] PROGRESS new_trials=300 dataset=MAWI memory=64KB phi=0.003 bucket=14
+[2026-12-02 07:23:57] PROGRESS new_trials=350 dataset=MAWI memory=64KB phi=0.003 bucket=64
+[2026-12-02 07:24:19] DONE dataset=MAWI memory=64KB phi=0.003
+[2026-12-02 07:24:19] START dataset=MAWI memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:24:42] PROGRESS new_trials=400 dataset=MAWI memory=64KB phi=0.005 bucket=25
+[2026-12-02 07:25:27] PROGRESS new_trials=450 dataset=MAWI memory=64KB phi=0.005 bucket=75
+[2026-12-02 07:25:40] DONE dataset=MAWI memory=64KB phi=0.005
+[2026-12-02 07:25:49] GROUND TRUTH COMPUTED dataset=Synthetic total=32000000
+[2026-12-02 07:25:49] START dataset=Synthetic memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:26:31] DONE dataset=Synthetic memory=16KB phi=0.001
+[2026-12-02 07:26:31] START dataset=Synthetic memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:26:59] PROGRESS new_trials=500 dataset=Synthetic memory=16KB phi=0.003 bucket=14
+[2026-12-02 07:27:15] DONE dataset=Synthetic memory=16KB phi=0.003
+[2026-12-02 07:27:15] START dataset=Synthetic memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:27:59] DONE dataset=Synthetic memory=16KB phi=0.005
+[2026-12-02 07:27:59] START dataset=Synthetic memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:28:37] PROGRESS new_trials=550 dataset=Synthetic memory=32KB phi=0.001 bucket=20
+[2026-12-02 07:29:26] DONE dataset=Synthetic memory=32KB phi=0.001
+[2026-12-02 07:29:26] START dataset=Synthetic memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:30:18] PROGRESS new_trials=600 dataset=Synthetic memory=32KB phi=0.003 bucket=26
+[2026-12-02 07:30:55] DONE dataset=Synthetic memory=32KB phi=0.003
+[2026-12-02 07:30:55] START dataset=Synthetic memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:32:00] PROGRESS new_trials=650 dataset=Synthetic memory=32KB phi=0.005 bucket=32
+[2026-12-02 07:32:24] DONE dataset=Synthetic memory=32KB phi=0.005
+[2026-12-02 07:32:24] START dataset=Synthetic memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:33:39] PROGRESS new_trials=700 dataset=Synthetic memory=64KB phi=0.001 bucket=38
+[2026-12-02 07:35:20] PROGRESS new_trials=750 dataset=Synthetic memory=64KB phi=0.001 bucket=88
+[2026-12-02 07:35:23] DONE dataset=Synthetic memory=64KB phi=0.001
+[2026-12-02 07:35:23] START dataset=Synthetic memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:37:01] PROGRESS new_trials=800 dataset=Synthetic memory=64KB phi=0.003 bucket=49
+[2026-12-02 07:38:23] DONE dataset=Synthetic memory=64KB phi=0.003
+[2026-12-02 07:38:23] START dataset=Synthetic memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:38:43] PROGRESS new_trials=850 dataset=Synthetic memory=64KB phi=0.005 bucket=10
+[2026-12-02 07:40:24] PROGRESS new_trials=900 dataset=Synthetic memory=64KB phi=0.005 bucket=60
+[2026-12-02 07:41:23] DONE dataset=Synthetic memory=64KB phi=0.005
+[2026-12-02 07:41:25] GROUND TRUTH COMPUTED dataset=WikiTalk total=7833140
+[2026-12-02 07:41:25] START dataset=WikiTalk memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:41:35] PROGRESS new_trials=950 dataset=WikiTalk memory=16KB phi=0.001 bucket=21
+[2026-12-02 07:41:36] DONE dataset=WikiTalk memory=16KB phi=0.001
+[2026-12-02 07:41:36] START dataset=WikiTalk memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:41:47] DONE dataset=WikiTalk memory=16KB phi=0.003
+[2026-12-02 07:41:47] START dataset=WikiTalk memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:41:59] DONE dataset=WikiTalk memory=16KB phi=0.005
+[2026-12-02 07:41:59] START dataset=WikiTalk memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:42:01] PROGRESS new_trials=1000 dataset=WikiTalk memory=32KB phi=0.001 bucket=5
+[2026-12-02 07:42:21] DONE dataset=WikiTalk memory=32KB phi=0.001
+[2026-12-02 07:42:21] START dataset=WikiTalk memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:42:27] PROGRESS new_trials=1050 dataset=WikiTalk memory=32KB phi=0.003 bucket=11
+[2026-12-02 07:42:44] DONE dataset=WikiTalk memory=32KB phi=0.003
+[2026-12-02 07:42:44] START dataset=WikiTalk memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:42:53] PROGRESS new_trials=1100 dataset=WikiTalk memory=32KB phi=0.005 bucket=17
+[2026-12-02 07:43:07] DONE dataset=WikiTalk memory=32KB phi=0.005
+[2026-12-02 07:43:07] START dataset=WikiTalk memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:43:18] PROGRESS new_trials=1150 dataset=WikiTalk memory=64KB phi=0.001 bucket=23
+[2026-12-02 07:43:44] PROGRESS new_trials=1200 dataset=WikiTalk memory=64KB phi=0.001 bucket=73
+[2026-12-02 07:43:53] DONE dataset=WikiTalk memory=64KB phi=0.001
+[2026-12-02 07:43:53] START dataset=WikiTalk memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:44:10] PROGRESS new_trials=1250 dataset=WikiTalk memory=64KB phi=0.003 bucket=34
+[2026-12-02 07:44:37] PROGRESS new_trials=1300 dataset=WikiTalk memory=64KB phi=0.003 bucket=84
+[2026-12-02 07:44:39] DONE dataset=WikiTalk memory=64KB phi=0.003
+[2026-12-02 07:44:39] START dataset=WikiTalk memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:45:03] PROGRESS new_trials=1350 dataset=WikiTalk memory=64KB phi=0.005 bucket=45
+[2026-12-02 07:45:26] DONE dataset=WikiTalk memory=64KB phi=0.005
+[2026-12-02 07:45:26] GROUND TRUTH COMPUTED dataset=Email total=61046
+[2026-12-02 07:45:26] START dataset=Email memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:45:26] PROGRESS new_trials=1400 dataset=Email memory=16KB phi=0.001 bucket=6
+[2026-12-02 07:45:27] DONE dataset=Email memory=16KB phi=0.001
+[2026-12-02 07:45:27] START dataset=Email memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:45:27] DONE dataset=Email memory=16KB phi=0.003
+[2026-12-02 07:45:27] START dataset=Email memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:45:28] PROGRESS new_trials=1450 dataset=Email memory=16KB phi=0.005 bucket=12
+[2026-12-02 07:45:28] DONE dataset=Email memory=16KB phi=0.005
+[2026-12-02 07:45:28] START dataset=Email memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:45:29] PROGRESS new_trials=1500 dataset=Email memory=32KB phi=0.001 bucket=40
+[2026-12-02 07:45:29] DONE dataset=Email memory=32KB phi=0.001
+[2026-12-02 07:45:29] START dataset=Email memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:45:30] DONE dataset=Email memory=32KB phi=0.003
+[2026-12-02 07:45:30] START dataset=Email memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:45:30] PROGRESS new_trials=1550 dataset=Email memory=32KB phi=0.005 bucket=2
+[2026-12-02 07:45:31] DONE dataset=Email memory=32KB phi=0.005
+[2026-12-02 07:45:31] START dataset=Email memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:45:31] PROGRESS new_trials=1600 dataset=Email memory=64KB phi=0.001 bucket=8
+[2026-12-02 07:45:33] PROGRESS new_trials=1650 dataset=Email memory=64KB phi=0.001 bucket=58
+[2026-12-02 07:45:33] DONE dataset=Email memory=64KB phi=0.001
+[2026-12-02 07:45:33] START dataset=Email memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:45:34] PROGRESS new_trials=1700 dataset=Email memory=64KB phi=0.003 bucket=19
+[2026-12-02 07:45:35] PROGRESS new_trials=1750 dataset=Email memory=64KB phi=0.003 bucket=69
+[2026-12-02 07:45:36] DONE dataset=Email memory=64KB phi=0.003
+[2026-12-02 07:45:36] START dataset=Email memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:45:36] PROGRESS new_trials=1800 dataset=Email memory=64KB phi=0.005 bucket=30
+[2026-12-02 07:45:38] PROGRESS new_trials=1850 dataset=Email memory=64KB phi=0.005 bucket=80
+[2026-12-02 07:45:38] DONE dataset=Email memory=64KB phi=0.005
+[2026-12-02 07:45:39] GROUND TRUTH COMPUTED dataset=CAIDA_0 total=2472727
+[2026-12-02 07:45:39] START dataset=CAIDA_0 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:45:42] DONE dataset=CAIDA_0 memory=16KB phi=0.001
+[2026-12-02 07:45:42] START dataset=CAIDA_0 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:45:46] PROGRESS new_trials=1900 dataset=CAIDA_0 memory=16KB phi=0.003 bucket=19
+[2026-12-02 07:45:47] DONE dataset=CAIDA_0 memory=16KB phi=0.003
+[2026-12-02 07:45:47] START dataset=CAIDA_0 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:45:51] DONE dataset=CAIDA_0 memory=16KB phi=0.005
+[2026-12-02 07:45:51] START dataset=CAIDA_0 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:45:55] PROGRESS new_trials=1950 dataset=CAIDA_0 memory=32KB phi=0.001 bucket=25
+[2026-12-02 07:45:59] DONE dataset=CAIDA_0 memory=32KB phi=0.001
+[2026-12-02 07:45:59] START dataset=CAIDA_0 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:46:05] PROGRESS new_trials=2000 dataset=CAIDA_0 memory=32KB phi=0.003 bucket=31
+[2026-12-02 07:46:07] DONE dataset=CAIDA_0 memory=32KB phi=0.003
+[2026-12-02 07:46:07] START dataset=CAIDA_0 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:46:15] PROGRESS new_trials=2050 dataset=CAIDA_0 memory=32KB phi=0.005 bucket=37
+[2026-12-02 07:46:16] DONE dataset=CAIDA_0 memory=32KB phi=0.005
+[2026-12-02 07:46:16] START dataset=CAIDA_0 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:46:24] PROGRESS new_trials=2100 dataset=CAIDA_0 memory=64KB phi=0.001 bucket=43
+[2026-12-02 07:46:33] DONE dataset=CAIDA_0 memory=64KB phi=0.001
+[2026-12-02 07:46:33] START dataset=CAIDA_0 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:46:33] PROGRESS new_trials=2150 dataset=CAIDA_0 memory=64KB phi=0.003 bucket=4
+[2026-12-02 07:46:43] PROGRESS new_trials=2200 dataset=CAIDA_0 memory=64KB phi=0.003 bucket=54
+[2026-12-02 07:46:50] DONE dataset=CAIDA_0 memory=64KB phi=0.003
+[2026-12-02 07:46:50] START dataset=CAIDA_0 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:46:53] PROGRESS new_trials=2250 dataset=CAIDA_0 memory=64KB phi=0.005 bucket=15
+[2026-12-02 07:47:02] PROGRESS new_trials=2300 dataset=CAIDA_0 memory=64KB phi=0.005 bucket=65
+[2026-12-02 07:47:07] DONE dataset=CAIDA_0 memory=64KB phi=0.005
+[2026-12-02 07:47:07] GROUND TRUTH COMPUTED dataset=CAIDA_1 total=2489780
+[2026-12-02 07:47:07] START dataset=CAIDA_1 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:47:11] DONE dataset=CAIDA_1 memory=16KB phi=0.001
+[2026-12-02 07:47:11] START dataset=CAIDA_1 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:47:12] PROGRESS new_trials=2350 dataset=CAIDA_1 memory=16KB phi=0.003 bucket=4
+[2026-12-02 07:47:15] DONE dataset=CAIDA_1 memory=16KB phi=0.003
+[2026-12-02 07:47:15] START dataset=CAIDA_1 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:47:20] DONE dataset=CAIDA_1 memory=16KB phi=0.005
+[2026-12-02 07:47:20] START dataset=CAIDA_1 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:47:21] PROGRESS new_trials=2400 dataset=CAIDA_1 memory=32KB phi=0.001 bucket=10
+[2026-12-02 07:47:28] DONE dataset=CAIDA_1 memory=32KB phi=0.001
+[2026-12-02 07:47:28] START dataset=CAIDA_1 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:47:31] PROGRESS new_trials=2450 dataset=CAIDA_1 memory=32KB phi=0.003 bucket=16
+[2026-12-02 07:47:36] DONE dataset=CAIDA_1 memory=32KB phi=0.003
+[2026-12-02 07:47:36] START dataset=CAIDA_1 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:47:41] PROGRESS new_trials=2500 dataset=CAIDA_1 memory=32KB phi=0.005 bucket=22
+[2026-12-02 07:47:45] DONE dataset=CAIDA_1 memory=32KB phi=0.005
+[2026-12-02 07:47:45] START dataset=CAIDA_1 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:47:50] PROGRESS new_trials=2550 dataset=CAIDA_1 memory=64KB phi=0.001 bucket=28
+[2026-12-02 07:47:59] PROGRESS new_trials=2600 dataset=CAIDA_1 memory=64KB phi=0.001 bucket=78
+[2026-12-02 07:48:01] DONE dataset=CAIDA_1 memory=64KB phi=0.001
+[2026-12-02 07:48:01] START dataset=CAIDA_1 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:48:09] PROGRESS new_trials=2650 dataset=CAIDA_1 memory=64KB phi=0.003 bucket=39
+[2026-12-02 07:48:19] PROGRESS new_trials=2700 dataset=CAIDA_1 memory=64KB phi=0.003 bucket=89
+[2026-12-02 07:48:19] DONE dataset=CAIDA_1 memory=64KB phi=0.003
+[2026-12-02 07:48:19] START dataset=CAIDA_1 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:48:29] PROGRESS new_trials=2750 dataset=CAIDA_1 memory=64KB phi=0.005 bucket=50
+[2026-12-02 07:48:36] DONE dataset=CAIDA_1 memory=64KB phi=0.005
+[2026-12-02 07:48:37] GROUND TRUTH COMPUTED dataset=CAIDA_2 total=2517685
+[2026-12-02 07:48:37] START dataset=CAIDA_2 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:48:39] PROGRESS new_trials=2800 dataset=CAIDA_2 memory=16KB phi=0.001 bucket=11
+[2026-12-02 07:48:41] DONE dataset=CAIDA_2 memory=16KB phi=0.001
+[2026-12-02 07:48:41] START dataset=CAIDA_2 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:48:45] DONE dataset=CAIDA_2 memory=16KB phi=0.003
+[2026-12-02 07:48:45] START dataset=CAIDA_2 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:48:49] PROGRESS new_trials=2850 dataset=CAIDA_2 memory=16KB phi=0.005 bucket=17
+[2026-12-02 07:48:49] DONE dataset=CAIDA_2 memory=16KB phi=0.005
+[2026-12-02 07:48:49] START dataset=CAIDA_2 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:48:58] DONE dataset=CAIDA_2 memory=32KB phi=0.001
+[2026-12-02 07:48:58] START dataset=CAIDA_2 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:48:58] PROGRESS new_trials=2900 dataset=CAIDA_2 memory=32KB phi=0.003 bucket=1
+[2026-12-02 07:49:06] DONE dataset=CAIDA_2 memory=32KB phi=0.003
+[2026-12-02 07:49:06] START dataset=CAIDA_2 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:49:08] PROGRESS new_trials=2950 dataset=CAIDA_2 memory=32KB phi=0.005 bucket=7
+[2026-12-02 07:49:15] DONE dataset=CAIDA_2 memory=32KB phi=0.005
+[2026-12-02 07:49:15] START dataset=CAIDA_2 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:49:17] PROGRESS new_trials=3000 dataset=CAIDA_2 memory=64KB phi=0.001 bucket=13
+[2026-12-02 07:49:27] PROGRESS new_trials=3050 dataset=CAIDA_2 memory=64KB phi=0.001 bucket=63
+[2026-12-02 07:49:32] DONE dataset=CAIDA_2 memory=64KB phi=0.001
+[2026-12-02 07:49:32] START dataset=CAIDA_2 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:49:37] PROGRESS new_trials=3100 dataset=CAIDA_2 memory=64KB phi=0.003 bucket=24
+[2026-12-02 07:49:46] PROGRESS new_trials=3150 dataset=CAIDA_2 memory=64KB phi=0.003 bucket=74
+[2026-12-02 07:49:49] DONE dataset=CAIDA_2 memory=64KB phi=0.003
+[2026-12-02 07:49:49] START dataset=CAIDA_2 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:49:56] PROGRESS new_trials=3200 dataset=CAIDA_2 memory=64KB phi=0.005 bucket=35
+[2026-12-02 07:50:06] PROGRESS new_trials=3250 dataset=CAIDA_2 memory=64KB phi=0.005 bucket=85
+[2026-12-02 07:50:07] DONE dataset=CAIDA_2 memory=64KB phi=0.005
+[2026-12-02 07:50:07] GROUND TRUTH COMPUTED dataset=CAIDA_3 total=2530158
+[2026-12-02 07:50:07] START dataset=CAIDA_3 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:50:11] DONE dataset=CAIDA_3 memory=16KB phi=0.001
+[2026-12-02 07:50:11] START dataset=CAIDA_3 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:50:16] DONE dataset=CAIDA_3 memory=16KB phi=0.003
+[2026-12-02 07:50:16] START dataset=CAIDA_3 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:50:16] PROGRESS new_trials=3300 dataset=CAIDA_3 memory=16KB phi=0.005 bucket=2
+[2026-12-02 07:50:20] DONE dataset=CAIDA_3 memory=16KB phi=0.005
+[2026-12-02 07:50:20] START dataset=CAIDA_3 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:50:26] PROGRESS new_trials=3350 dataset=CAIDA_3 memory=32KB phi=0.001 bucket=30
+[2026-12-02 07:50:28] DONE dataset=CAIDA_3 memory=32KB phi=0.001
+[2026-12-02 07:50:28] START dataset=CAIDA_3 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:50:35] PROGRESS new_trials=3400 dataset=CAIDA_3 memory=32KB phi=0.003 bucket=36
+[2026-12-02 07:50:37] DONE dataset=CAIDA_3 memory=32KB phi=0.003
+[2026-12-02 07:50:37] START dataset=CAIDA_3 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:50:45] PROGRESS new_trials=3450 dataset=CAIDA_3 memory=32KB phi=0.005 bucket=42
+[2026-12-02 07:50:46] DONE dataset=CAIDA_3 memory=32KB phi=0.005
+[2026-12-02 07:50:46] START dataset=CAIDA_3 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:50:55] PROGRESS new_trials=3500 dataset=CAIDA_3 memory=64KB phi=0.001 bucket=48
+[2026-12-02 07:51:03] DONE dataset=CAIDA_3 memory=64KB phi=0.001
+[2026-12-02 07:51:03] START dataset=CAIDA_3 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:51:04] PROGRESS new_trials=3550 dataset=CAIDA_3 memory=64KB phi=0.003 bucket=9
+[2026-12-02 07:51:14] PROGRESS new_trials=3600 dataset=CAIDA_3 memory=64KB phi=0.003 bucket=59
+[2026-12-02 07:51:20] DONE dataset=CAIDA_3 memory=64KB phi=0.003
+[2026-12-02 07:51:20] START dataset=CAIDA_3 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:51:24] PROGRESS new_trials=3650 dataset=CAIDA_3 memory=64KB phi=0.005 bucket=20
+[2026-12-02 07:51:34] PROGRESS new_trials=3700 dataset=CAIDA_3 memory=64KB phi=0.005 bucket=70
+[2026-12-02 07:51:37] DONE dataset=CAIDA_3 memory=64KB phi=0.005
+[2026-12-02 07:51:38] GROUND TRUTH COMPUTED dataset=CAIDA_4 total=2518856
+[2026-12-02 07:51:38] START dataset=CAIDA_4 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:51:42] DONE dataset=CAIDA_4 memory=16KB phi=0.001
+[2026-12-02 07:51:42] START dataset=CAIDA_4 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:51:44] PROGRESS new_trials=3750 dataset=CAIDA_4 memory=16KB phi=0.003 bucket=9
+[2026-12-02 07:51:46] DONE dataset=CAIDA_4 memory=16KB phi=0.003
+[2026-12-02 07:51:46] START dataset=CAIDA_4 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:51:50] DONE dataset=CAIDA_4 memory=16KB phi=0.005
+[2026-12-02 07:51:50] START dataset=CAIDA_4 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:51:53] PROGRESS new_trials=3800 dataset=CAIDA_4 memory=32KB phi=0.001 bucket=15
+[2026-12-02 07:51:59] DONE dataset=CAIDA_4 memory=32KB phi=0.001
+[2026-12-02 07:51:59] START dataset=CAIDA_4 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:52:03] PROGRESS new_trials=3850 dataset=CAIDA_4 memory=32KB phi=0.003 bucket=21
+[2026-12-02 07:52:07] DONE dataset=CAIDA_4 memory=32KB phi=0.003
+[2026-12-02 07:52:07] START dataset=CAIDA_4 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:52:12] PROGRESS new_trials=3900 dataset=CAIDA_4 memory=32KB phi=0.005 bucket=27
+[2026-12-02 07:52:16] DONE dataset=CAIDA_4 memory=32KB phi=0.005
+[2026-12-02 07:52:16] START dataset=CAIDA_4 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:52:22] PROGRESS new_trials=3950 dataset=CAIDA_4 memory=64KB phi=0.001 bucket=33
+[2026-12-02 07:52:32] PROGRESS new_trials=4000 dataset=CAIDA_4 memory=64KB phi=0.001 bucket=83
+[2026-12-02 07:52:33] DONE dataset=CAIDA_4 memory=64KB phi=0.001
+[2026-12-02 07:52:33] START dataset=CAIDA_4 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:52:41] PROGRESS new_trials=4050 dataset=CAIDA_4 memory=64KB phi=0.003 bucket=44
+[2026-12-02 07:52:50] DONE dataset=CAIDA_4 memory=64KB phi=0.003
+[2026-12-02 07:52:50] START dataset=CAIDA_4 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:52:51] PROGRESS new_trials=4100 dataset=CAIDA_4 memory=64KB phi=0.005 bucket=5
+[2026-12-02 07:53:01] PROGRESS new_trials=4150 dataset=CAIDA_4 memory=64KB phi=0.005 bucket=55
+[2026-12-02 07:53:07] DONE dataset=CAIDA_4 memory=64KB phi=0.005
+[2026-12-02 07:53:08] GROUND TRUTH COMPUTED dataset=CAIDA_5 total=2530680
+[2026-12-02 07:53:08] START dataset=CAIDA_5 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:53:11] PROGRESS new_trials=4200 dataset=CAIDA_5 memory=16KB phi=0.001 bucket=16
+[2026-12-02 07:53:12] DONE dataset=CAIDA_5 memory=16KB phi=0.001
+[2026-12-02 07:53:12] START dataset=CAIDA_5 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:53:16] DONE dataset=CAIDA_5 memory=16KB phi=0.003
+[2026-12-02 07:53:16] START dataset=CAIDA_5 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:53:20] PROGRESS new_trials=4250 dataset=CAIDA_5 memory=16KB phi=0.005 bucket=22
+[2026-12-02 07:53:20] DONE dataset=CAIDA_5 memory=16KB phi=0.005
+[2026-12-02 07:53:20] START dataset=CAIDA_5 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:53:29] DONE dataset=CAIDA_5 memory=32KB phi=0.001
+[2026-12-02 07:53:29] START dataset=CAIDA_5 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:53:30] PROGRESS new_trials=4300 dataset=CAIDA_5 memory=32KB phi=0.003 bucket=6
+[2026-12-02 07:53:37] DONE dataset=CAIDA_5 memory=32KB phi=0.003
+[2026-12-02 07:53:37] START dataset=CAIDA_5 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:53:39] PROGRESS new_trials=4350 dataset=CAIDA_5 memory=32KB phi=0.005 bucket=12
+[2026-12-02 07:53:46] DONE dataset=CAIDA_5 memory=32KB phi=0.005
+[2026-12-02 07:53:46] START dataset=CAIDA_5 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:53:49] PROGRESS new_trials=4400 dataset=CAIDA_5 memory=64KB phi=0.001 bucket=18
+[2026-12-02 07:53:58] PROGRESS new_trials=4450 dataset=CAIDA_5 memory=64KB phi=0.001 bucket=68
+[2026-12-02 07:54:03] DONE dataset=CAIDA_5 memory=64KB phi=0.001
+[2026-12-02 07:54:03] START dataset=CAIDA_5 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:54:08] PROGRESS new_trials=4500 dataset=CAIDA_5 memory=64KB phi=0.003 bucket=29
+[2026-12-02 07:54:18] PROGRESS new_trials=4550 dataset=CAIDA_5 memory=64KB phi=0.003 bucket=79
+[2026-12-02 07:54:20] DONE dataset=CAIDA_5 memory=64KB phi=0.003
+[2026-12-02 07:54:20] START dataset=CAIDA_5 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:54:28] PROGRESS new_trials=4600 dataset=CAIDA_5 memory=64KB phi=0.005 bucket=40
+[2026-12-02 07:54:38] DONE dataset=CAIDA_5 memory=64KB phi=0.005
+[2026-12-02 07:54:38] GROUND TRUTH COMPUTED dataset=CAIDA_6 total=2517752
+[2026-12-02 07:54:38] START dataset=CAIDA_6 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:54:39] PROGRESS new_trials=4650 dataset=CAIDA_6 memory=16KB phi=0.001 bucket=1
+[2026-12-02 07:54:42] DONE dataset=CAIDA_6 memory=16KB phi=0.001
+[2026-12-02 07:54:42] START dataset=CAIDA_6 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:54:47] DONE dataset=CAIDA_6 memory=16KB phi=0.003
+[2026-12-02 07:54:47] START dataset=CAIDA_6 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:54:48] PROGRESS new_trials=4700 dataset=CAIDA_6 memory=16KB phi=0.005 bucket=7
+[2026-12-02 07:54:51] DONE dataset=CAIDA_6 memory=16KB phi=0.005
+[2026-12-02 07:54:51] START dataset=CAIDA_6 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:54:57] PROGRESS new_trials=4750 dataset=CAIDA_6 memory=32KB phi=0.001 bucket=35
+[2026-12-02 07:54:59] DONE dataset=CAIDA_6 memory=32KB phi=0.001
+[2026-12-02 07:54:59] START dataset=CAIDA_6 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:55:07] PROGRESS new_trials=4800 dataset=CAIDA_6 memory=32KB phi=0.003 bucket=41
+[2026-12-02 07:55:08] DONE dataset=CAIDA_6 memory=32KB phi=0.003
+[2026-12-02 07:55:08] START dataset=CAIDA_6 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:55:16] DONE dataset=CAIDA_6 memory=32KB phi=0.005
+[2026-12-02 07:55:16] START dataset=CAIDA_6 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:55:17] PROGRESS new_trials=4850 dataset=CAIDA_6 memory=64KB phi=0.001 bucket=3
+[2026-12-02 07:55:26] PROGRESS new_trials=4900 dataset=CAIDA_6 memory=64KB phi=0.001 bucket=53
+[2026-12-02 07:55:33] DONE dataset=CAIDA_6 memory=64KB phi=0.001
+[2026-12-02 07:55:33] START dataset=CAIDA_6 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:55:36] PROGRESS new_trials=4950 dataset=CAIDA_6 memory=64KB phi=0.003 bucket=14
+[2026-12-02 07:55:46] PROGRESS new_trials=5000 dataset=CAIDA_6 memory=64KB phi=0.003 bucket=64
+[2026-12-02 07:55:51] DONE dataset=CAIDA_6 memory=64KB phi=0.003
+[2026-12-02 07:55:51] START dataset=CAIDA_6 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:55:56] PROGRESS new_trials=5050 dataset=CAIDA_6 memory=64KB phi=0.005 bucket=25
+[2026-12-02 07:56:05] PROGRESS new_trials=5100 dataset=CAIDA_6 memory=64KB phi=0.005 bucket=75
+[2026-12-02 07:56:08] DONE dataset=CAIDA_6 memory=64KB phi=0.005
+[2026-12-02 07:56:09] GROUND TRUTH COMPUTED dataset=CAIDA_7 total=2515396
+[2026-12-02 07:56:09] START dataset=CAIDA_7 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:56:13] DONE dataset=CAIDA_7 memory=16KB phi=0.001
+[2026-12-02 07:56:13] START dataset=CAIDA_7 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:56:15] PROGRESS new_trials=5150 dataset=CAIDA_7 memory=16KB phi=0.003 bucket=14
+[2026-12-02 07:56:17] DONE dataset=CAIDA_7 memory=16KB phi=0.003
+[2026-12-02 07:56:17] START dataset=CAIDA_7 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:56:21] DONE dataset=CAIDA_7 memory=16KB phi=0.005
+[2026-12-02 07:56:21] START dataset=CAIDA_7 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:56:25] PROGRESS new_trials=5200 dataset=CAIDA_7 memory=32KB phi=0.001 bucket=20
+[2026-12-02 07:56:29] DONE dataset=CAIDA_7 memory=32KB phi=0.001
+[2026-12-02 07:56:29] START dataset=CAIDA_7 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:56:34] PROGRESS new_trials=5250 dataset=CAIDA_7 memory=32KB phi=0.003 bucket=26
+[2026-12-02 07:56:38] DONE dataset=CAIDA_7 memory=32KB phi=0.003
+[2026-12-02 07:56:38] START dataset=CAIDA_7 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:56:44] PROGRESS new_trials=5300 dataset=CAIDA_7 memory=32KB phi=0.005 bucket=32
+[2026-12-02 07:56:47] DONE dataset=CAIDA_7 memory=32KB phi=0.005
+[2026-12-02 07:56:47] START dataset=CAIDA_7 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:56:54] PROGRESS new_trials=5350 dataset=CAIDA_7 memory=64KB phi=0.001 bucket=38
+[2026-12-02 07:57:03] PROGRESS new_trials=5400 dataset=CAIDA_7 memory=64KB phi=0.001 bucket=88
+[2026-12-02 07:57:04] DONE dataset=CAIDA_7 memory=64KB phi=0.001
+[2026-12-02 07:57:04] START dataset=CAIDA_7 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:57:13] PROGRESS new_trials=5450 dataset=CAIDA_7 memory=64KB phi=0.003 bucket=49
+[2026-12-02 07:57:21] DONE dataset=CAIDA_7 memory=64KB phi=0.003
+[2026-12-02 07:57:21] START dataset=CAIDA_7 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:57:23] PROGRESS new_trials=5500 dataset=CAIDA_7 memory=64KB phi=0.005 bucket=10
+[2026-12-02 07:57:32] PROGRESS new_trials=5550 dataset=CAIDA_7 memory=64KB phi=0.005 bucket=60
+[2026-12-02 07:57:38] DONE dataset=CAIDA_7 memory=64KB phi=0.005
+[2026-12-02 07:57:39] GROUND TRUTH COMPUTED dataset=CAIDA_8 total=2501781
+[2026-12-02 07:57:39] START dataset=CAIDA_8 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:57:42] PROGRESS new_trials=5600 dataset=CAIDA_8 memory=16KB phi=0.001 bucket=21
+[2026-12-02 07:57:43] DONE dataset=CAIDA_8 memory=16KB phi=0.001
+[2026-12-02 07:57:43] START dataset=CAIDA_8 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:57:47] DONE dataset=CAIDA_8 memory=16KB phi=0.003
+[2026-12-02 07:57:47] START dataset=CAIDA_8 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:57:51] DONE dataset=CAIDA_8 memory=16KB phi=0.005
+[2026-12-02 07:57:51] START dataset=CAIDA_8 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:57:52] PROGRESS new_trials=5650 dataset=CAIDA_8 memory=32KB phi=0.001 bucket=5
+[2026-12-02 07:57:59] DONE dataset=CAIDA_8 memory=32KB phi=0.001
+[2026-12-02 07:57:59] START dataset=CAIDA_8 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:58:01] PROGRESS new_trials=5700 dataset=CAIDA_8 memory=32KB phi=0.003 bucket=11
+[2026-12-02 07:58:08] DONE dataset=CAIDA_8 memory=32KB phi=0.003
+[2026-12-02 07:58:08] START dataset=CAIDA_8 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:58:11] PROGRESS new_trials=5750 dataset=CAIDA_8 memory=32KB phi=0.005 bucket=17
+[2026-12-02 07:58:16] DONE dataset=CAIDA_8 memory=32KB phi=0.005
+[2026-12-02 07:58:16] START dataset=CAIDA_8 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:58:20] PROGRESS new_trials=5800 dataset=CAIDA_8 memory=64KB phi=0.001 bucket=23
+[2026-12-02 07:58:30] PROGRESS new_trials=5850 dataset=CAIDA_8 memory=64KB phi=0.001 bucket=73
+[2026-12-02 07:58:33] DONE dataset=CAIDA_8 memory=64KB phi=0.001
+[2026-12-02 07:58:33] START dataset=CAIDA_8 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 07:58:40] PROGRESS new_trials=5900 dataset=CAIDA_8 memory=64KB phi=0.003 bucket=34
+[2026-12-02 07:58:49] PROGRESS new_trials=5950 dataset=CAIDA_8 memory=64KB phi=0.003 bucket=84
+[2026-12-02 07:58:50] DONE dataset=CAIDA_8 memory=64KB phi=0.003
+[2026-12-02 07:58:50] START dataset=CAIDA_8 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 07:58:59] PROGRESS new_trials=6000 dataset=CAIDA_8 memory=64KB phi=0.005 bucket=45
+[2026-12-02 07:59:08] DONE dataset=CAIDA_8 memory=64KB phi=0.005
+[2026-12-02 07:59:08] GROUND TRUTH COMPUTED dataset=CAIDA_9 total=2493844
+[2026-12-02 07:59:08] START dataset=CAIDA_9 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 07:59:09] PROGRESS new_trials=6050 dataset=CAIDA_9 memory=16KB phi=0.001 bucket=6
+[2026-12-02 07:59:12] DONE dataset=CAIDA_9 memory=16KB phi=0.001
+[2026-12-02 07:59:12] START dataset=CAIDA_9 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 07:59:16] DONE dataset=CAIDA_9 memory=16KB phi=0.003
+[2026-12-02 07:59:16] START dataset=CAIDA_9 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 07:59:19] PROGRESS new_trials=6100 dataset=CAIDA_9 memory=16KB phi=0.005 bucket=12
+[2026-12-02 07:59:21] DONE dataset=CAIDA_9 memory=16KB phi=0.005
+[2026-12-02 07:59:21] START dataset=CAIDA_9 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 07:59:28] PROGRESS new_trials=6150 dataset=CAIDA_9 memory=32KB phi=0.001 bucket=40
+[2026-12-02 07:59:29] DONE dataset=CAIDA_9 memory=32KB phi=0.001
+[2026-12-02 07:59:29] START dataset=CAIDA_9 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 07:59:37] DONE dataset=CAIDA_9 memory=32KB phi=0.003
+[2026-12-02 07:59:37] START dataset=CAIDA_9 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 07:59:38] PROGRESS new_trials=6200 dataset=CAIDA_9 memory=32KB phi=0.005 bucket=2
+[2026-12-02 07:59:46] DONE dataset=CAIDA_9 memory=32KB phi=0.005
+[2026-12-02 07:59:46] START dataset=CAIDA_9 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 07:59:47] PROGRESS new_trials=6250 dataset=CAIDA_9 memory=64KB phi=0.001 bucket=8
+[2026-12-02 07:59:56] PROGRESS new_trials=6300 dataset=CAIDA_9 memory=64KB phi=0.001 bucket=58
+[2026-12-02 08:00:02] DONE dataset=CAIDA_9 memory=64KB phi=0.001
+[2026-12-02 08:00:02] START dataset=CAIDA_9 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 08:00:06] PROGRESS new_trials=6350 dataset=CAIDA_9 memory=64KB phi=0.003 bucket=19
+[2026-12-02 08:00:16] PROGRESS new_trials=6400 dataset=CAIDA_9 memory=64KB phi=0.003 bucket=69
+[2026-12-02 08:00:20] DONE dataset=CAIDA_9 memory=64KB phi=0.003
+[2026-12-02 08:00:20] START dataset=CAIDA_9 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 08:00:26] PROGRESS new_trials=6450 dataset=CAIDA_9 memory=64KB phi=0.005 bucket=30
+[2026-12-02 08:00:36] PROGRESS new_trials=6500 dataset=CAIDA_9 memory=64KB phi=0.005 bucket=80
+[2026-12-02 08:00:37] DONE dataset=CAIDA_9 memory=64KB phi=0.005
+[2026-12-02 08:00:38] GROUND TRUTH COMPUTED dataset=CAIDA_10 total=2465020
+[2026-12-02 08:00:38] START dataset=CAIDA_10 memory=16KB phi=0.001 completed=0/22
+[2026-12-02 08:00:42] DONE dataset=CAIDA_10 memory=16KB phi=0.001
+[2026-12-02 08:00:42] START dataset=CAIDA_10 memory=16KB phi=0.003 completed=0/22
+[2026-12-02 08:00:45] PROGRESS new_trials=6550 dataset=CAIDA_10 memory=16KB phi=0.003 bucket=19
+[2026-12-02 08:00:46] DONE dataset=CAIDA_10 memory=16KB phi=0.003
+[2026-12-02 08:00:46] START dataset=CAIDA_10 memory=16KB phi=0.005 completed=0/22
+[2026-12-02 08:00:50] DONE dataset=CAIDA_10 memory=16KB phi=0.005
+[2026-12-02 08:00:50] START dataset=CAIDA_10 memory=32KB phi=0.001 completed=0/44
+[2026-12-02 08:00:55] PROGRESS new_trials=6600 dataset=CAIDA_10 memory=32KB phi=0.001 bucket=25
+[2026-12-02 08:00:58] DONE dataset=CAIDA_10 memory=32KB phi=0.001
+[2026-12-02 08:00:58] START dataset=CAIDA_10 memory=32KB phi=0.003 completed=0/44
+[2026-12-02 08:01:04] PROGRESS new_trials=6650 dataset=CAIDA_10 memory=32KB phi=0.003 bucket=31
+[2026-12-02 08:01:07] DONE dataset=CAIDA_10 memory=32KB phi=0.003
+[2026-12-02 08:01:07] START dataset=CAIDA_10 memory=32KB phi=0.005 completed=0/44
+[2026-12-02 08:01:15] PROGRESS new_trials=6700 dataset=CAIDA_10 memory=32KB phi=0.005 bucket=37
+[2026-12-02 08:01:16] DONE dataset=CAIDA_10 memory=32KB phi=0.005
+[2026-12-02 08:01:16] START dataset=CAIDA_10 memory=64KB phi=0.001 completed=0/89
+[2026-12-02 08:01:24] PROGRESS new_trials=6750 dataset=CAIDA_10 memory=64KB phi=0.001 bucket=43
+[2026-12-02 08:01:33] DONE dataset=CAIDA_10 memory=64KB phi=0.001
+[2026-12-02 08:01:33] START dataset=CAIDA_10 memory=64KB phi=0.003 completed=0/89
+[2026-12-02 08:01:34] PROGRESS new_trials=6800 dataset=CAIDA_10 memory=64KB phi=0.003 bucket=4
+[2026-12-02 08:01:43] PROGRESS new_trials=6850 dataset=CAIDA_10 memory=64KB phi=0.003 bucket=54
+[2026-12-02 08:01:50] DONE dataset=CAIDA_10 memory=64KB phi=0.003
+[2026-12-02 08:01:50] START dataset=CAIDA_10 memory=64KB phi=0.005 completed=0/89
+[2026-12-02 08:01:53] PROGRESS new_trials=6900 dataset=CAIDA_10 memory=64KB phi=0.005 bucket=15
+[2026-12-02 08:02:03] PROGRESS new_trials=6950 dataset=CAIDA_10 memory=64KB phi=0.005 bucket=65
+[2026-12-02 08:02:07] DONE dataset=CAIDA_10 memory=64KB phi=0.005
+[2026-12-02 08:02:07] GRID HEAVYLOCKER FINISHED new_trials=6974
+[2026-12-04 21:20:17] GRID HEAVYLOCKER START datasets=15 expected_trials=6975 seed=13
+[2026-12-04 21:20:20] GROUND TRUTH COMPUTED dataset=MAWI total=14187538
+[2026-12-04 21:20:20] START dataset=MAWI memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=16KB phi=0.001
+[2026-12-04 21:20:20] START dataset=MAWI memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=16KB phi=0.003
+[2026-12-04 21:20:20] START dataset=MAWI memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=16KB phi=0.005
+[2026-12-04 21:20:20] START dataset=MAWI memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=32KB phi=0.001
+[2026-12-04 21:20:20] START dataset=MAWI memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=32KB phi=0.003
+[2026-12-04 21:20:20] START dataset=MAWI memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=32KB phi=0.005
+[2026-12-04 21:20:20] START dataset=MAWI memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=64KB phi=0.001
+[2026-12-04 21:20:20] START dataset=MAWI memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=64KB phi=0.003
+[2026-12-04 21:20:20] START dataset=MAWI memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:20] DONE dataset=MAWI memory=64KB phi=0.005
+[2026-12-04 21:20:30] GROUND TRUTH COMPUTED dataset=Synthetic total=32000000
+[2026-12-04 21:20:30] START dataset=Synthetic memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=16KB phi=0.001
+[2026-12-04 21:20:30] START dataset=Synthetic memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=16KB phi=0.003
+[2026-12-04 21:20:30] START dataset=Synthetic memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=16KB phi=0.005
+[2026-12-04 21:20:30] START dataset=Synthetic memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=32KB phi=0.001
+[2026-12-04 21:20:30] START dataset=Synthetic memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=32KB phi=0.003
+[2026-12-04 21:20:30] START dataset=Synthetic memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=32KB phi=0.005
+[2026-12-04 21:20:30] START dataset=Synthetic memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=64KB phi=0.001
+[2026-12-04 21:20:30] START dataset=Synthetic memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=64KB phi=0.003
+[2026-12-04 21:20:30] START dataset=Synthetic memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:30] DONE dataset=Synthetic memory=64KB phi=0.005
+[2026-12-04 21:20:31] GROUND TRUTH COMPUTED dataset=WikiTalk total=7833140
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=16KB phi=0.001
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=16KB phi=0.003
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=16KB phi=0.005
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=32KB phi=0.001
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=32KB phi=0.003
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=32KB phi=0.005
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=64KB phi=0.001
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=64KB phi=0.003
+[2026-12-04 21:20:31] START dataset=WikiTalk memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=WikiTalk memory=64KB phi=0.005
+[2026-12-04 21:20:31] GROUND TRUTH COMPUTED dataset=Email total=61046
+[2026-12-04 21:20:31] START dataset=Email memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=Email memory=16KB phi=0.001
+[2026-12-04 21:20:31] START dataset=Email memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=Email memory=16KB phi=0.003
+[2026-12-04 21:20:31] START dataset=Email memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:31] DONE dataset=Email memory=16KB phi=0.005
+[2026-12-04 21:20:31] START dataset=Email memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=Email memory=32KB phi=0.001
+[2026-12-04 21:20:31] START dataset=Email memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=Email memory=32KB phi=0.003
+[2026-12-04 21:20:31] START dataset=Email memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:31] DONE dataset=Email memory=32KB phi=0.005
+[2026-12-04 21:20:31] START dataset=Email memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=Email memory=64KB phi=0.001
+[2026-12-04 21:20:31] START dataset=Email memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=Email memory=64KB phi=0.003
+[2026-12-04 21:20:31] START dataset=Email memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:31] DONE dataset=Email memory=64KB phi=0.005
+[2026-12-04 21:20:32] GROUND TRUTH COMPUTED dataset=CAIDA_0 total=2472727
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=16KB phi=0.001
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=16KB phi=0.003
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=16KB phi=0.005
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=32KB phi=0.001
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=32KB phi=0.003
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=32KB phi=0.005
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=64KB phi=0.001
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=64KB phi=0.003
+[2026-12-04 21:20:32] START dataset=CAIDA_0 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:32] DONE dataset=CAIDA_0 memory=64KB phi=0.005
+[2026-12-04 21:20:33] GROUND TRUTH COMPUTED dataset=CAIDA_1 total=2489780
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=16KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=16KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=16KB phi=0.005
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=32KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=32KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=32KB phi=0.005
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=64KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=64KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_1 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_1 memory=64KB phi=0.005
+[2026-12-04 21:20:33] GROUND TRUTH COMPUTED dataset=CAIDA_2 total=2517685
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=16KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=16KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=16KB phi=0.005
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=32KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=32KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=32KB phi=0.005
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=64KB phi=0.001
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=64KB phi=0.003
+[2026-12-04 21:20:33] START dataset=CAIDA_2 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:33] DONE dataset=CAIDA_2 memory=64KB phi=0.005
+[2026-12-04 21:20:34] GROUND TRUTH COMPUTED dataset=CAIDA_3 total=2530158
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=16KB phi=0.001
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=16KB phi=0.003
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=16KB phi=0.005
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=32KB phi=0.001
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=32KB phi=0.003
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=32KB phi=0.005
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=64KB phi=0.001
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=64KB phi=0.003
+[2026-12-04 21:20:34] START dataset=CAIDA_3 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:34] DONE dataset=CAIDA_3 memory=64KB phi=0.005
+[2026-12-04 21:20:35] GROUND TRUTH COMPUTED dataset=CAIDA_4 total=2518856
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=16KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=16KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=16KB phi=0.005
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=32KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=32KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=32KB phi=0.005
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=64KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=64KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_4 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_4 memory=64KB phi=0.005
+[2026-12-04 21:20:35] GROUND TRUTH COMPUTED dataset=CAIDA_5 total=2530680
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=16KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=16KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=16KB phi=0.005
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=32KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=32KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=32KB phi=0.005
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=64KB phi=0.001
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=64KB phi=0.003
+[2026-12-04 21:20:35] START dataset=CAIDA_5 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:35] DONE dataset=CAIDA_5 memory=64KB phi=0.005
+[2026-12-04 21:20:36] GROUND TRUTH COMPUTED dataset=CAIDA_6 total=2517752
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=16KB phi=0.001
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=16KB phi=0.003
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=16KB phi=0.005
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=32KB phi=0.001
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=32KB phi=0.003
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=32KB phi=0.005
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=64KB phi=0.001
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=64KB phi=0.003
+[2026-12-04 21:20:36] START dataset=CAIDA_6 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:36] DONE dataset=CAIDA_6 memory=64KB phi=0.005
+[2026-12-04 21:20:37] GROUND TRUTH COMPUTED dataset=CAIDA_7 total=2515396
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=16KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=16KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=16KB phi=0.005
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=32KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=32KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=32KB phi=0.005
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=64KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=64KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_7 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_7 memory=64KB phi=0.005
+[2026-12-04 21:20:37] GROUND TRUTH COMPUTED dataset=CAIDA_8 total=2501781
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=16KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=16KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=16KB phi=0.005
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=32KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=32KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=32KB phi=0.005
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=64KB phi=0.001
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=64KB phi=0.003
+[2026-12-04 21:20:37] START dataset=CAIDA_8 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:37] DONE dataset=CAIDA_8 memory=64KB phi=0.005
+[2026-12-04 21:20:38] GROUND TRUTH COMPUTED dataset=CAIDA_9 total=2493844
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=16KB phi=0.001
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=16KB phi=0.003
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=16KB phi=0.005
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=32KB phi=0.001
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=32KB phi=0.003
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=32KB phi=0.005
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=64KB phi=0.001
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=64KB phi=0.003
+[2026-12-04 21:20:38] START dataset=CAIDA_9 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:38] DONE dataset=CAIDA_9 memory=64KB phi=0.005
+[2026-12-04 21:20:39] GROUND TRUTH COMPUTED dataset=CAIDA_10 total=2465020
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=16KB phi=0.001
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=16KB phi=0.003
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=16KB phi=0.005
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=32KB phi=0.001
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=32KB phi=0.003
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=32KB phi=0.005
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=64KB phi=0.001
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=64KB phi=0.003
+[2026-12-04 21:20:39] START dataset=CAIDA_10 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:20:39] DONE dataset=CAIDA_10 memory=64KB phi=0.005
+[2026-12-04 21:20:39] GRID HEAVYLOCKER FINISHED new_trials=0
+[2026-12-04 21:21:01] GRID HEAVYLOCKER START datasets=15 expected_trials=6975 seed=13
+[2026-12-04 21:21:04] GROUND TRUTH COMPUTED dataset=MAWI total=14187538
+[2026-12-04 21:21:04] START dataset=MAWI memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=16KB phi=0.001
+[2026-12-04 21:21:04] START dataset=MAWI memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=16KB phi=0.003
+[2026-12-04 21:21:04] START dataset=MAWI memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=16KB phi=0.005
+[2026-12-04 21:21:04] START dataset=MAWI memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=32KB phi=0.001
+[2026-12-04 21:21:04] START dataset=MAWI memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=32KB phi=0.003
+[2026-12-04 21:21:04] START dataset=MAWI memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=32KB phi=0.005
+[2026-12-04 21:21:04] START dataset=MAWI memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=64KB phi=0.001
+[2026-12-04 21:21:04] START dataset=MAWI memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=64KB phi=0.003
+[2026-12-04 21:21:04] START dataset=MAWI memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:04] DONE dataset=MAWI memory=64KB phi=0.005
+[2026-12-04 21:21:14] GROUND TRUTH COMPUTED dataset=Synthetic total=32000000
+[2026-12-04 21:21:14] START dataset=Synthetic memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=16KB phi=0.001
+[2026-12-04 21:21:14] START dataset=Synthetic memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=16KB phi=0.003
+[2026-12-04 21:21:14] START dataset=Synthetic memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=16KB phi=0.005
+[2026-12-04 21:21:14] START dataset=Synthetic memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=32KB phi=0.001
+[2026-12-04 21:21:14] START dataset=Synthetic memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=32KB phi=0.003
+[2026-12-04 21:21:14] START dataset=Synthetic memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=32KB phi=0.005
+[2026-12-04 21:21:14] START dataset=Synthetic memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=64KB phi=0.001
+[2026-12-04 21:21:14] START dataset=Synthetic memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=64KB phi=0.003
+[2026-12-04 21:21:14] START dataset=Synthetic memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:14] DONE dataset=Synthetic memory=64KB phi=0.005
+[2026-12-04 21:21:15] GROUND TRUTH COMPUTED dataset=WikiTalk total=7833140
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=16KB phi=0.001
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=16KB phi=0.003
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=16KB phi=0.005
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=32KB phi=0.001
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=32KB phi=0.003
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=32KB phi=0.005
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=64KB phi=0.001
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=64KB phi=0.003
+[2026-12-04 21:21:15] START dataset=WikiTalk memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=WikiTalk memory=64KB phi=0.005
+[2026-12-04 21:21:15] GROUND TRUTH COMPUTED dataset=Email total=61046
+[2026-12-04 21:21:15] START dataset=Email memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=Email memory=16KB phi=0.001
+[2026-12-04 21:21:15] START dataset=Email memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=Email memory=16KB phi=0.003
+[2026-12-04 21:21:15] START dataset=Email memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:15] DONE dataset=Email memory=16KB phi=0.005
+[2026-12-04 21:21:15] START dataset=Email memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=Email memory=32KB phi=0.001
+[2026-12-04 21:21:15] START dataset=Email memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=Email memory=32KB phi=0.003
+[2026-12-04 21:21:15] START dataset=Email memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:15] DONE dataset=Email memory=32KB phi=0.005
+[2026-12-04 21:21:15] START dataset=Email memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=Email memory=64KB phi=0.001
+[2026-12-04 21:21:15] START dataset=Email memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=Email memory=64KB phi=0.003
+[2026-12-04 21:21:15] START dataset=Email memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:15] DONE dataset=Email memory=64KB phi=0.005
+[2026-12-04 21:21:16] GROUND TRUTH COMPUTED dataset=CAIDA_0 total=2472727
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=16KB phi=0.001
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=16KB phi=0.003
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=16KB phi=0.005
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=32KB phi=0.001
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=32KB phi=0.003
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=32KB phi=0.005
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=64KB phi=0.001
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=64KB phi=0.003
+[2026-12-04 21:21:16] START dataset=CAIDA_0 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:16] DONE dataset=CAIDA_0 memory=64KB phi=0.005
+[2026-12-04 21:21:17] GROUND TRUTH COMPUTED dataset=CAIDA_1 total=2489780
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=16KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=16KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=16KB phi=0.005
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=32KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=32KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=32KB phi=0.005
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=64KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=64KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_1 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_1 memory=64KB phi=0.005
+[2026-12-04 21:21:17] GROUND TRUTH COMPUTED dataset=CAIDA_2 total=2517685
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=16KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=16KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=16KB phi=0.005
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=32KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=32KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=32KB phi=0.005
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=64KB phi=0.001
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=64KB phi=0.003
+[2026-12-04 21:21:17] START dataset=CAIDA_2 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:17] DONE dataset=CAIDA_2 memory=64KB phi=0.005
+[2026-12-04 21:21:18] GROUND TRUTH COMPUTED dataset=CAIDA_3 total=2530158
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=16KB phi=0.001
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=16KB phi=0.003
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=16KB phi=0.005
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=32KB phi=0.001
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=32KB phi=0.003
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=32KB phi=0.005
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=64KB phi=0.001
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=64KB phi=0.003
+[2026-12-04 21:21:18] START dataset=CAIDA_3 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:18] DONE dataset=CAIDA_3 memory=64KB phi=0.005
+[2026-12-04 21:21:19] GROUND TRUTH COMPUTED dataset=CAIDA_4 total=2518856
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=16KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=16KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=16KB phi=0.005
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=32KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=32KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=32KB phi=0.005
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=64KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=64KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_4 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_4 memory=64KB phi=0.005
+[2026-12-04 21:21:19] GROUND TRUTH COMPUTED dataset=CAIDA_5 total=2530680
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=16KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=16KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=16KB phi=0.005
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=32KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=32KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=32KB phi=0.005
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=64KB phi=0.001
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=64KB phi=0.003
+[2026-12-04 21:21:19] START dataset=CAIDA_5 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:19] DONE dataset=CAIDA_5 memory=64KB phi=0.005
+[2026-12-04 21:21:20] GROUND TRUTH COMPUTED dataset=CAIDA_6 total=2517752
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=16KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=16KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=16KB phi=0.005
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=32KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=32KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=32KB phi=0.005
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=64KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=64KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_6 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_6 memory=64KB phi=0.005
+[2026-12-04 21:21:20] GROUND TRUTH COMPUTED dataset=CAIDA_7 total=2515396
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=16KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=16KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=16KB phi=0.005
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=32KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=32KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=32KB phi=0.005
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=64KB phi=0.001
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=64KB phi=0.003
+[2026-12-04 21:21:20] START dataset=CAIDA_7 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:20] DONE dataset=CAIDA_7 memory=64KB phi=0.005
+[2026-12-04 21:21:21] GROUND TRUTH COMPUTED dataset=CAIDA_8 total=2501781
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=16KB phi=0.001
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=16KB phi=0.003
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=16KB phi=0.005
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=32KB phi=0.001
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=32KB phi=0.003
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=32KB phi=0.005
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=64KB phi=0.001
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=64KB phi=0.003
+[2026-12-04 21:21:21] START dataset=CAIDA_8 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:21] DONE dataset=CAIDA_8 memory=64KB phi=0.005
+[2026-12-04 21:21:22] GROUND TRUTH COMPUTED dataset=CAIDA_9 total=2493844
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=16KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=16KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=16KB phi=0.005
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=32KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=32KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=32KB phi=0.005
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=64KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=64KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_9 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_9 memory=64KB phi=0.005
+[2026-12-04 21:21:22] GROUND TRUTH COMPUTED dataset=CAIDA_10 total=2465020
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=16KB phi=0.001 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=16KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=16KB phi=0.003 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=16KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=16KB phi=0.005 completed=22/22
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=16KB phi=0.005
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=32KB phi=0.001 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=32KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=32KB phi=0.003 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=32KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=32KB phi=0.005 completed=44/44
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=32KB phi=0.005
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=64KB phi=0.001 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=64KB phi=0.001
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=64KB phi=0.003 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=64KB phi=0.003
+[2026-12-04 21:21:22] START dataset=CAIDA_10 memory=64KB phi=0.005 completed=89/89
+[2026-12-04 21:21:22] DONE dataset=CAIDA_10 memory=64KB phi=0.005
+[2026-12-04 21:21:22] GRID HEAVYLOCKER FINISHED new_trials=0
+[2026-12-04 21:24:47] GRID HEAVYLOCKER START datasets=4 expected_trials=1860 seed=13
+[2026-12-04 21:24:48] GROUND TRUTH COMPUTED dataset=Zipf_0.7 total=2000000
+[2026-12-04 21:24:48] START dataset=Zipf_0.7 memory=16KB phi=0.001 completed=0/22
+[2026-12-04 21:24:48] STOPPED BY LIMIT new_trials=1
+[2026-12-04 21:25:21] GRID HEAVYLOCKER START datasets=4 expected_trials=1860 seed=13
+[2026-12-04 21:25:22] GROUND TRUTH COMPUTED dataset=Zipf_0.7 total=2000000
+[2026-12-04 21:25:22] START dataset=Zipf_0.7 memory=16KB phi=0.001 completed=1/22
+[2026-12-04 21:25:25] DONE dataset=Zipf_0.7 memory=16KB phi=0.001
+[2026-12-04 21:25:25] START dataset=Zipf_0.7 memory=16KB phi=0.003 completed=0/22
+[2026-12-04 21:25:28] DONE dataset=Zipf_0.7 memory=16KB phi=0.003
+[2026-12-04 21:25:28] START dataset=Zipf_0.7 memory=16KB phi=0.005 completed=0/22
+[2026-12-04 21:25:29] PROGRESS new_trials=50 dataset=Zipf_0.7 memory=16KB phi=0.005 bucket=7
+[2026-12-04 21:25:31] DONE dataset=Zipf_0.7 memory=16KB phi=0.005
+[2026-12-04 21:25:31] START dataset=Zipf_0.7 memory=32KB phi=0.001 completed=0/44
+[2026-12-04 21:25:36] PROGRESS new_trials=100 dataset=Zipf_0.7 memory=32KB phi=0.001 bucket=35
+[2026-12-04 21:25:38] DONE dataset=Zipf_0.7 memory=32KB phi=0.001
+[2026-12-04 21:25:38] START dataset=Zipf_0.7 memory=32KB phi=0.003 completed=0/44
+[2026-12-04 21:25:44] PROGRESS new_trials=150 dataset=Zipf_0.7 memory=32KB phi=0.003 bucket=41
+[2026-12-04 21:25:44] DONE dataset=Zipf_0.7 memory=32KB phi=0.003
+[2026-12-04 21:25:44] START dataset=Zipf_0.7 memory=32KB phi=0.005 completed=0/44
+[2026-12-04 21:25:51] DONE dataset=Zipf_0.7 memory=32KB phi=0.005
+[2026-12-04 21:25:51] START dataset=Zipf_0.7 memory=64KB phi=0.001 completed=0/89
+[2026-12-04 21:25:51] PROGRESS new_trials=200 dataset=Zipf_0.7 memory=64KB phi=0.001 bucket=3
+[2026-12-04 21:25:59] PROGRESS new_trials=250 dataset=Zipf_0.7 memory=64KB phi=0.001 bucket=53
+[2026-12-04 21:26:04] DONE dataset=Zipf_0.7 memory=64KB phi=0.001
+[2026-12-04 21:26:04] START dataset=Zipf_0.7 memory=64KB phi=0.003 completed=0/89
+[2026-12-04 21:26:06] PROGRESS new_trials=300 dataset=Zipf_0.7 memory=64KB phi=0.003 bucket=14
+[2026-12-04 21:26:14] PROGRESS new_trials=350 dataset=Zipf_0.7 memory=64KB phi=0.003 bucket=64
+[2026-12-04 21:26:18] DONE dataset=Zipf_0.7 memory=64KB phi=0.003
+[2026-12-04 21:26:18] START dataset=Zipf_0.7 memory=64KB phi=0.005 completed=0/89
+[2026-12-04 21:26:21] PROGRESS new_trials=400 dataset=Zipf_0.7 memory=64KB phi=0.005 bucket=25
+[2026-12-04 21:26:29] PROGRESS new_trials=450 dataset=Zipf_0.7 memory=64KB phi=0.005 bucket=75
+[2026-12-04 21:26:31] DONE dataset=Zipf_0.7 memory=64KB phi=0.005
+[2026-12-04 21:26:32] GROUND TRUTH COMPUTED dataset=Zipf_1.5 total=2000000
+[2026-12-04 21:26:32] START dataset=Zipf_1.5 memory=16KB phi=0.001 completed=0/22
+[2026-12-04 21:26:35] DONE dataset=Zipf_1.5 memory=16KB phi=0.001
+[2026-12-04 21:26:35] START dataset=Zipf_1.5 memory=16KB phi=0.003 completed=0/22
+[2026-12-04 21:26:37] PROGRESS new_trials=500 dataset=Zipf_1.5 memory=16KB phi=0.003 bucket=14
+[2026-12-04 21:26:38] DONE dataset=Zipf_1.5 memory=16KB phi=0.003
+[2026-12-04 21:26:38] START dataset=Zipf_1.5 memory=16KB phi=0.005 completed=0/22
+[2026-12-04 21:26:41] DONE dataset=Zipf_1.5 memory=16KB phi=0.005
+[2026-12-04 21:26:41] START dataset=Zipf_1.5 memory=32KB phi=0.001 completed=0/44
+[2026-12-04 21:26:44] PROGRESS new_trials=550 dataset=Zipf_1.5 memory=32KB phi=0.001 bucket=20
+[2026-12-04 21:26:48] DONE dataset=Zipf_1.5 memory=32KB phi=0.001
+[2026-12-04 21:26:48] START dataset=Zipf_1.5 memory=32KB phi=0.003 completed=0/44
+[2026-12-04 21:26:52] PROGRESS new_trials=600 dataset=Zipf_1.5 memory=32KB phi=0.003 bucket=26
+[2026-12-04 21:26:54] DONE dataset=Zipf_1.5 memory=32KB phi=0.003
+[2026-12-04 21:26:54] START dataset=Zipf_1.5 memory=32KB phi=0.005 completed=0/44
+[2026-12-04 21:26:59] PROGRESS new_trials=650 dataset=Zipf_1.5 memory=32KB phi=0.005 bucket=32
+[2026-12-04 21:27:01] DONE dataset=Zipf_1.5 memory=32KB phi=0.005
+[2026-12-04 21:27:01] START dataset=Zipf_1.5 memory=64KB phi=0.001 completed=0/89
+[2026-12-04 21:27:06] PROGRESS new_trials=700 dataset=Zipf_1.5 memory=64KB phi=0.001 bucket=38
+[2026-12-04 21:27:14] PROGRESS new_trials=750 dataset=Zipf_1.5 memory=64KB phi=0.001 bucket=88
+[2026-12-04 21:27:14] DONE dataset=Zipf_1.5 memory=64KB phi=0.001
+[2026-12-04 21:27:14] START dataset=Zipf_1.5 memory=64KB phi=0.003 completed=0/89
+[2026-12-04 21:27:21] PROGRESS new_trials=800 dataset=Zipf_1.5 memory=64KB phi=0.003 bucket=49
+[2026-12-04 21:27:27] DONE dataset=Zipf_1.5 memory=64KB phi=0.003
+[2026-12-04 21:27:27] START dataset=Zipf_1.5 memory=64KB phi=0.005 completed=0/89
+[2026-12-04 21:27:28] PROGRESS new_trials=850 dataset=Zipf_1.5 memory=64KB phi=0.005 bucket=10
+[2026-12-04 21:27:36] PROGRESS new_trials=900 dataset=Zipf_1.5 memory=64KB phi=0.005 bucket=60
+[2026-12-04 21:27:40] DONE dataset=Zipf_1.5 memory=64KB phi=0.005
+[2026-12-04 21:27:41] GROUND TRUTH COMPUTED dataset=Zipf_3.0 total=2000000
+[2026-12-04 21:27:41] START dataset=Zipf_3.0 memory=16KB phi=0.001 completed=0/22
+[2026-12-04 21:27:43] PROGRESS new_trials=950 dataset=Zipf_3.0 memory=16KB phi=0.001 bucket=21
+[2026-12-04 21:27:44] DONE dataset=Zipf_3.0 memory=16KB phi=0.001
+[2026-12-04 21:27:44] START dataset=Zipf_3.0 memory=16KB phi=0.003 completed=0/22
+[2026-12-04 21:27:47] DONE dataset=Zipf_3.0 memory=16KB phi=0.003
+[2026-12-04 21:27:47] START dataset=Zipf_3.0 memory=16KB phi=0.005 completed=0/22
+[2026-12-04 21:27:50] DONE dataset=Zipf_3.0 memory=16KB phi=0.005
+[2026-12-04 21:27:50] START dataset=Zipf_3.0 memory=32KB phi=0.001 completed=0/44
+[2026-12-04 21:27:51] PROGRESS new_trials=1000 dataset=Zipf_3.0 memory=32KB phi=0.001 bucket=5
+[2026-12-04 21:27:56] DONE dataset=Zipf_3.0 memory=32KB phi=0.001
+[2026-12-04 21:27:56] START dataset=Zipf_3.0 memory=32KB phi=0.003 completed=0/44
+[2026-12-04 21:27:58] PROGRESS new_trials=1050 dataset=Zipf_3.0 memory=32KB phi=0.003 bucket=11
+[2026-12-04 21:28:02] DONE dataset=Zipf_3.0 memory=32KB phi=0.003
+[2026-12-04 21:28:02] START dataset=Zipf_3.0 memory=32KB phi=0.005 completed=0/44
+[2026-12-04 21:28:04] PROGRESS new_trials=1100 dataset=Zipf_3.0 memory=32KB phi=0.005 bucket=17
+[2026-12-04 21:28:08] DONE dataset=Zipf_3.0 memory=32KB phi=0.005
+[2026-12-04 21:28:08] START dataset=Zipf_3.0 memory=64KB phi=0.001 completed=0/89
+[2026-12-04 21:28:11] PROGRESS new_trials=1150 dataset=Zipf_3.0 memory=64KB phi=0.001 bucket=23
+[2026-12-04 21:28:18] PROGRESS new_trials=1200 dataset=Zipf_3.0 memory=64KB phi=0.001 bucket=73
+[2026-12-04 21:28:20] DONE dataset=Zipf_3.0 memory=64KB phi=0.001
+[2026-12-04 21:28:20] START dataset=Zipf_3.0 memory=64KB phi=0.003 completed=0/89
+[2026-12-04 21:28:25] PROGRESS new_trials=1250 dataset=Zipf_3.0 memory=64KB phi=0.003 bucket=34
+[2026-12-04 21:28:32] PROGRESS new_trials=1300 dataset=Zipf_3.0 memory=64KB phi=0.003 bucket=84
+[2026-12-04 21:28:33] DONE dataset=Zipf_3.0 memory=64KB phi=0.003
+[2026-12-04 21:28:33] START dataset=Zipf_3.0 memory=64KB phi=0.005 completed=0/89
+[2026-12-04 21:28:39] PROGRESS new_trials=1350 dataset=Zipf_3.0 memory=64KB phi=0.005 bucket=45
+[2026-12-04 21:28:45] DONE dataset=Zipf_3.0 memory=64KB phi=0.005
+[2026-12-04 21:28:45] GROUND TRUTH COMPUTED dataset=Zipf_5.0 total=2000000
+[2026-12-04 21:28:45] START dataset=Zipf_5.0 memory=16KB phi=0.001 completed=0/22
+[2026-12-04 21:28:46] PROGRESS new_trials=1400 dataset=Zipf_5.0 memory=16KB phi=0.001 bucket=6
+[2026-12-04 21:28:48] DONE dataset=Zipf_5.0 memory=16KB phi=0.001
+[2026-12-04 21:28:48] START dataset=Zipf_5.0 memory=16KB phi=0.003 completed=0/22
+[2026-12-04 21:28:51] DONE dataset=Zipf_5.0 memory=16KB phi=0.003
+[2026-12-04 21:28:51] START dataset=Zipf_5.0 memory=16KB phi=0.005 completed=0/22
+[2026-12-04 21:28:53] PROGRESS new_trials=1450 dataset=Zipf_5.0 memory=16KB phi=0.005 bucket=12
+[2026-12-04 21:28:54] DONE dataset=Zipf_5.0 memory=16KB phi=0.005
+[2026-12-04 21:28:54] START dataset=Zipf_5.0 memory=32KB phi=0.001 completed=0/44
+[2026-12-04 21:28:59] PROGRESS new_trials=1500 dataset=Zipf_5.0 memory=32KB phi=0.001 bucket=40
+[2026-12-04 21:29:00] DONE dataset=Zipf_5.0 memory=32KB phi=0.001
+[2026-12-04 21:29:00] START dataset=Zipf_5.0 memory=32KB phi=0.003 completed=0/44
+[2026-12-04 21:29:05] DONE dataset=Zipf_5.0 memory=32KB phi=0.003
+[2026-12-04 21:29:05] START dataset=Zipf_5.0 memory=32KB phi=0.005 completed=0/44
+[2026-12-04 21:29:06] PROGRESS new_trials=1550 dataset=Zipf_5.0 memory=32KB phi=0.005 bucket=2
+[2026-12-04 21:29:11] DONE dataset=Zipf_5.0 memory=32KB phi=0.005
+[2026-12-04 21:29:11] START dataset=Zipf_5.0 memory=64KB phi=0.001 completed=0/89
+[2026-12-04 21:29:12] PROGRESS new_trials=1600 dataset=Zipf_5.0 memory=64KB phi=0.001 bucket=8
+[2026-12-04 21:29:19] PROGRESS new_trials=1650 dataset=Zipf_5.0 memory=64KB phi=0.001 bucket=58
+[2026-12-04 21:29:23] DONE dataset=Zipf_5.0 memory=64KB phi=0.001
+[2026-12-04 21:29:23] START dataset=Zipf_5.0 memory=64KB phi=0.003 completed=0/89
+[2026-12-04 21:29:25] PROGRESS new_trials=1700 dataset=Zipf_5.0 memory=64KB phi=0.003 bucket=19
+[2026-12-04 21:29:31] PROGRESS new_trials=1750 dataset=Zipf_5.0 memory=64KB phi=0.003 bucket=69
+[2026-12-04 21:29:34] DONE dataset=Zipf_5.0 memory=64KB phi=0.003
+[2026-12-04 21:29:34] START dataset=Zipf_5.0 memory=64KB phi=0.005 completed=0/89
+[2026-12-04 21:29:38] PROGRESS new_trials=1800 dataset=Zipf_5.0 memory=64KB phi=0.005 bucket=30
+[2026-12-04 21:29:45] PROGRESS new_trials=1850 dataset=Zipf_5.0 memory=64KB phi=0.005 bucket=80
+[2026-12-04 21:29:46] DONE dataset=Zipf_5.0 memory=64KB phi=0.005
+[2026-12-04 21:29:46] GRID HEAVYLOCKER FINISHED new_trials=1859

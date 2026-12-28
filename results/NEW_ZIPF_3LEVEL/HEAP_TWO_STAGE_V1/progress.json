@@ -1,0 +1,146 @@
+{
+  "current": "fine_cm_0.3",
+  "finished": 16,
+  "total": 32,
+  "progress": 51.8679,
+  "eta_hours": 30.97,
+  "finish_Beijing": "2026-12-22 05:16:08+08:00",
+  "updated": "2026-12-20 22:17:59+08:00",
+  "jobs": {
+    "coarse_cm_0.3": {
+      "initial": 51811,
+      "saved": 50049,
+      "seconds": 8997.83655188304,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_0.5": {
+      "initial": 55593,
+      "saved": 50076,
+      "seconds": 8039.717949555008,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_0.6": {
+      "initial": 56549,
+      "saved": 51014,
+      "seconds": 7763.526112778025,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_0.9": {
+      "initial": 54649,
+      "saved": 48667,
+      "seconds": 6655.335286676971,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_1.5": {
+      "initial": 53158,
+      "saved": 46430,
+      "seconds": 5575.364770599976,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_2.1": {
+      "initial": 51590,
+      "saved": 43859,
+      "seconds": 4855.885336989013,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_2.5": {
+      "initial": 51280,
+      "saved": 43783,
+      "seconds": 4580.252891362034,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_cm_3.0": {
+      "initial": 52648,
+      "saved": 44308,
+      "seconds": 4400.098122105948,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_0.3": {
+      "initial": 38720,
+      "saved": 36059,
+      "seconds": 6216.720490196996,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_0.5": {
+      "initial": 40453,
+      "saved": 36934,
+      "seconds": 6311.749462484979,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_0.6": {
+      "initial": 40774,
+      "saved": 37488,
+      "seconds": 6360.0957947750285,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_0.9": {
+      "initial": 40083,
+      "saved": 36958,
+      "seconds": 6037.501229299873,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_1.5": {
+      "initial": 40211,
+      "saved": 36875,
+      "seconds": 5611.505872098991,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_2.1": {
+      "initial": 41444,
+      "saved": 37278,
+      "seconds": 5261.634123833966,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_2.5": {
+      "initial": 41334,
+      "saved": 37090,
+      "seconds": 5058.611712007958,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "coarse_count_3.0": {
+      "initial": 42867,
+      "saved": 38155,
+      "seconds": 4971.407447440899,
+      "pending": 0,
+      "fraction": 1,
+      "finished": true
+    },
+    "fine_cm_0.3": {
+      "initial": 310221,
+      "saved": 182804,
+      "seconds": 17737.27190265592,
+      "pending": 124798,
+      "fraction": 0.5977125984378878
+    }
+  }
+}

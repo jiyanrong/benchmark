@@ -1,0 +1,18 @@
+START algorithm=CMHeap rows_per_config=3 records=2000000 trueHH=79,23,12 FULL_INTEGER k>=2,d>=1,w>=1 budget=65536 query_repetitions=20
+CANDIDATES=1200 (bounded integer refinement, not complete enumeration)
+progress=1 k=16 d=2 w=32 memory=880 failures=0 configs/s=12.65 elapsed_s=0 ETA_s=94
+progress=2 k=16 d=3 w=32 memory=1028 failures=0 configs/s=12.13 elapsed_s=0 ETA_s=98
+progress=3 k=16 d=2 w=64 memory=1136 failures=0 configs/s=12.33 elapsed_s=0 ETA_s=97
+progress=117 k=63 d=3 w=368 memory=6540 failures=0 configs/s=11.42 elapsed_s=10 ETA_s=94
+progress=231 k=76 d=3 w=368 memory=6980 failures=0 configs/s=11.36 elapsed_s=20 ETA_s=85
+progress=337 k=78 d=3 w=385 memory=7248 failures=0 configs/s=11.09 elapsed_s=30 ETA_s=77
+progress=448 k=96 d=3 w=352 memory=7428 failures=0 configs/s=11.08 elapsed_s=40 ETA_s=67
+progress=558 k=94 d=3 w=384 memory=7748 failures=0 configs/s=11.06 elapsed_s=50 ETA_s=58
+progress=668 k=79 d=3 w=448 memory=8012 failures=0 configs/s=11.05 elapsed_s=60 ETA_s=48
+progress=781 k=60 d=4 w=384 memory=8216 failures=0 configs/s=11.07 elapsed_s=70 ETA_s=37
+progress=893 k=64 d=4 w=383 memory=8328 failures=0 configs/s=11.08 elapsed_s=80 ETA_s=27
+progress=999 k=68 d=4 w=383 memory=8456 failures=0 configs/s=11.01 elapsed_s=90 ETA_s=18
+progress=1064 k=72 d=2 w=769 memory=8568 failures=0 configs/s=10.56 elapsed_s=100 ETA_s=12
+progress=1131 k=127 d=3 w=376 memory=8684 failures=0 configs/s=10.21 elapsed_s=110 ETA_s=6
+progress=1197 k=78 d=3 w=512 memory=8772 failures=0 configs/s=9.90 elapsed_s=120 ETA_s=0
+DONE algorithm=CMHeap finished=1200 failures=0 csv=C:\Users\Administrator\Desktop\HH_Comparison\algorithms\Elasticsketch\ElasticSketchCode\src\CPU\heap_addon\deadline_v7_results\cm_zipf07_refined.csv

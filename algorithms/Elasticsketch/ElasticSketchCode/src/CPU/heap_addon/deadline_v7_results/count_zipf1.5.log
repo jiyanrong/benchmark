@@ -1,0 +1,18 @@
+START algorithm=CountHeap rows_per_config=3 records=2000000 trueHH=79,28,17 FULL_INTEGER k>=2,d>=1,w>=1 budget=65536 query_repetitions=20
+CANDIDATES=1200 (bounded integer refinement, not complete enumeration)
+progress=1 k=16 d=2 w=32 memory=2064 failures=0 configs/s=7.47 elapsed_s=0 ETA_s=160
+progress=2 k=16 d=3 w=32 memory=2224 failures=0 configs/s=6.92 elapsed_s=0 ETA_s=173
+progress=3 k=16 d=2 w=64 memory=2320 failures=0 configs/s=7.15 elapsed_s=0 ETA_s=167
+progress=100 k=31 d=2 w=2044 memory=19720 failures=0 configs/s=9.53 elapsed_s=10 ETA_s=115
+progress=210 k=63 d=2 w=1984 memory=22600 failures=0 configs/s=10.24 elapsed_s=20 ETA_s=96
+progress=323 k=68 d=2 w=2056 memory=23616 failures=0 configs/s=10.56 elapsed_s=30 ETA_s=83
+progress=431 k=80 d=2 w=2056 memory=24672 failures=0 configs/s=10.59 elapsed_s=40 ETA_s=72
+progress=531 k=60 d=3 w=1538 memory=24952 failures=0 configs/s=10.46 elapsed_s=50 ETA_s=63
+progress=627 k=66 d=3 w=1535 memory=25444 failures=0 configs/s=10.31 elapsed_s=60 ETA_s=55
+progress=726 k=72 d=3 w=1532 memory=25936 failures=0 configs/s=10.25 elapsed_s=70 ETA_s=46
+progress=819 k=82 d=3 w=1520 memory=26672 failures=0 configs/s=10.12 elapsed_s=80 ETA_s=37
+progress=908 k=88 d=3 w=1536 memory=27392 failures=0 configs/s=9.98 elapsed_s=90 ETA_s=29
+progress=998 k=126 d=2 w=2032 memory=28528 failures=0 configs/s=9.88 elapsed_s=101 ETA_s=20
+progress=1092 k=128 d=2 w=2056 memory=29936 failures=0 configs/s=9.83 elapsed_s=111 ETA_s=10
+progress=1189 k=136 d=2 w=2056 memory=30640 failures=0 configs/s=9.81 elapsed_s=121 ETA_s=1
+DONE algorithm=CountHeap finished=1200 failures=0 csv=C:\Users\Administrator\Desktop\HH_Comparison\algorithms\Elasticsketch\ElasticSketchCode\src\CPU\heap_addon\deadline_v7_results\count_zipf1.5_refined.csv
